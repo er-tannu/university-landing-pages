@@ -1,0 +1,175 @@
+{
+  "universities": {
+    "lpu": {
+      "id": "lpu",
+      "name": "Lovely Professional University",
+      "shortName": "LPU",
+      "location": {
+        "city": "Phagwara",
+        "state": "Punjab",
+        "country": "India",
+        "pincode": "144411"
+      },
+      "established": 2005,
+      "type": "Private University",
+      "ranking": {
+        "nirf_2024": 25,
+        "category": "University",
+        "qs_asia": 251,
+        "timesHigherEd": "601-800"
+      },
+      "accreditation": ["NAAC A+", "UGC Approved", "AICTE", "NBA"],
+      "statistics": {
+        "totalStudents": 30000,
+        "internationalStudents": 3000,
+        "faculty": 2000,
+        "campusArea": "600 acres",
+        "placementRate": 95
+      },
+      "contact": {
+        "phone": "1800-102-4431",
+        "email": "info@lpu.co.in",
+        "website": "https://www.lpu.in"
+      }
+    },
+    "thapar": {
+      "id": "thapar",
+      "name": "Thapar Institute of Engineering & Technology",
+      "shortName": "Thapar",
+      "location": {
+        "city": "Patiala",
+        "state": "Punjab",
+        "country": "India",
+        "pincode": "147004"
+      },
+      "established": 1956,
+      "type": "Deemed University",
+      "ranking": {
+        "nirf_2024": 29,
+        "category": "Engineering",
+        "qs_asia": 351,
+        "timesHigherEd": "401-500"
+      },
+      "accreditation": ["NAAC A+", "UGC Approved", "AICTE", "NBA"],
+      "statistics": {
+        "totalStudents": 12000,
+        "internationalStudents": 500,
+        "faculty": 450,
+        "campusArea": "250 acres",
+        "placementRate": 92
+      },
+      "contact": {
+        "phone": "0175-239-3021",
+        "email": "admissions@thapar.edu",
+        "website": "https://www.thapar.edu"
+      }
+    }
+  },
+  "courses": [
+    {
+      "id": "btech-cse",
+      "name": "B.Tech Computer Science Engineering",
+      "category": "Engineering",
+      "duration": "4 years",
+      "eligibility": "10+2 with PCM, 60% minimum",
+      "seats": 500,
+      "feePerYear": 180000,
+      "availableIntakes": ["2025", "2026"]
+    },
+    {
+      "id": "btech-ece",
+      "name": "B.Tech Electronics & Communication",
+      "category": "Engineering",
+      "duration": "4 years",
+      "eligibility": "10+2 with PCM, 60% minimum",
+      "seats": 300,
+      "feePerYear": 175000,
+      "availableIntakes": ["2025", "2026"]
+    },
+    {
+      "id": "mba",
+      "name": "Master of Business Administration",
+      "category": "Management",
+      "duration": "2 years",
+      "eligibility": "Bachelor's degree with 50% minimum",
+      "seats": 240,
+      "feePerYear": 450000,
+      "availableIntakes": ["2025", "2026"]
+    }
+  ],
+  "courseDetails": {
+    "btech-cse": {
+      "id": "btech-cse",
+      "name": "B.Tech Computer Science Engineering",
+      "university": "LPU",
+      "fees": {
+        "tuitionPerYear": 180000,
+        "hostelPerYear": 60000,
+        "totalPerYear": 240000,
+        "currency": "INR"
+      },
+      "placements": {
+        "averagePackage": 750000,
+        "highestPackage": 6400000,
+        "placementRate": 95,
+        "topRecruiters": [
+          {
+            "name": "Google",
+            "averagePackage": 5800000,
+            "roles": ["SDE", "SDE-2"]
+          },
+          {
+            "name": "Microsoft",
+            "averagePackage": 4800000,
+            "roles": ["Software Engineer"]
+          }
+        ]
+      },
+      "curriculum": {
+        "totalCredits": 160,
+        "semesters": 8,
+        "specializations": ["AI", "Data Science", "Cyber Security"]
+      }
+    }
+  },
+  "placements": {
+    "2024": {
+      "year": 2024,
+      "university": "LPU",
+      "overview": {
+        "totalStudents": 5000,
+        "studentsPlaced": 4750,
+        "placementRate": 95,
+        "averagePackage": 750000,
+        "highestPackage": 6400000
+      },
+      "departmentWise": [
+        {
+          "department": "Computer Science",
+          "totalStudents": 800,
+          "placed": 780,
+          "averagePackage": 950000,
+          "topRecruiters": [
+            {
+              "company": "Google",
+              "studentsHired": 25,
+              "averagePackage": 5800000
+            }
+          ]
+        }
+      ],
+      "packageRanges": [
+        {
+          "range": "3-5 LPA",
+          "count": 1500,
+          "percentage": 31.5
+        },
+        {
+          "range": "5-10 LPA",
+          "count": 2000,
+          "percentage": 42.1
+        }
+      ]
+    }
+  }
+}
